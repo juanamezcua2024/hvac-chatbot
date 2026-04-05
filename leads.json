@@ -1,0 +1,102 @@
+[
+  {
+    "category": "quote",
+    "issue": "I need a quote for a new furnace",
+    "name": "Juan",
+    "phone": "555-123-4567",
+    "zipCode": "60610",
+    "systemType": "furnace",
+    "preferredTime": "Friday afternoon",
+    "createdAt": "2026-04-02T18:27:01.702Z"
+  },
+  {
+    "category": "service",
+    "issue": "my ac is making a noise",
+    "name": "john",
+    "phone": "6162822922",
+    "zipCode": "27338",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-02T19:52:28.650Z"
+  },
+  {
+    "category": "emergency",
+    "issue": "i smell gas",
+    "name": "dan",
+    "phone": "7182282890",
+    "zipCode": "27362",
+    "systemType": "",
+    "preferredTime": "",
+    "createdAt": "2026-04-02T19:57:34.745Z"
+  },
+  {
+    "category": "service",
+    "issue": "my heat is out",
+    "name": "bob",
+    "phone": "7182923383",
+    "zipCode": "82933",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-02T19:58:34.379Z"
+  },
+  {
+    "category": "service",
+    "issue": "my heat is out",
+    "name": "rob",
+    "phone": "8277381888",
+    "zipCode": "28393",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-02T20:00:15.773Z"
+  },
+  {
+    "category": "service",
+    "issue": "my cooling is out",
+    "name": "xavier",
+    "phone": "8928292999",
+    "zipCode": "3283",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-02T20:00:28.236Z"
+  },
+  {
+    "category": "service",
+    "issue": "my heats out",
+    "name": "juan",
+    "phone": "7162627228",
+    "zipCode": "27873",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-03T04:35:46.262Z"
+  },
+  {
+    "category": "emergency",
+    "issue": "i smell gas",
+    "name": "juan",
+    "phone": "1761717222",
+    "zipCode": "17228",
+    "systemType": "",
+    "preferredTime": "",
+    "createdAt": "2026-04-03T04:37:50.072Z"
+  },
+  {
+    "category": "service",
+    "issue": "heats outy",
+    "name": "dj",
+    "phone": "7172627272",
+    "zipCode": "27338",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-04T02:41:57.249Z"
+  },
+  {
+    "category": "service",
+    "issue": "heats out",
+    "name": "james",
+    "phone": "6172882888",
+    "zipCode": "29363",
+    "systemType": "",
+    "preferredTime": "tomorrow morning",
+    "createdAt": "2026-04-05T17:05:26.679Z"
+  }
+]
